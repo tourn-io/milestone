@@ -1,4 +1,53 @@
-# Base de prospection terrain — `Tournio` (35 entreprises vérifiées en IDF)
+# Base de prospection terrain — `Tournio`
+
+> **Nouvelle liste ultra-ciblée B2B2C (Grandes villes France — 53 entreprises vérifiées) :** [prospects-tournio-france-b2b.csv](./prospects-tournio-france-b2b.csv) *(**30 vrais spécialistes livraison/montage de meubles pour magasins** + **23 magasins meubles/canapés/literie** à Paris/IDF, Lyon, Marseille, Nice, Montpellier, Toulouse, Bordeaux, Lille, Nantes, Rennes, Strasbourg)*
+> **Liste initiale Île-de-France (suivi des premiers appels) :** [prospects-tournio-idf.csv](./prospects-tournio-idf.csv)
+
+---
+
+## 🎯 TOP PRIORITÉ — 30 vraies TPE/PME de livraison & montage de meubles (Grandes villes France)
+
+*(Filtrées directement sur leurs sites web : livraison + montage de meubles/literie/cuisines pour magasins & pros — voir les 53 lignes complètes dans [prospects-tournio-france-b2b.csv](./prospects-tournio-france-b2b.csv))*
+
+| # | Entreprise | Métropole | Téléphone(s) | Spécialité vérifiée | Assigné |
+|---|---|---|---|---|---|
+| 1 | **Movea Logistics** | Paris / IDF | `07 61 73 22 53` / `06 98 59 09 58` | Sous-traitance livraison & montage pour magasins literie/meubles IDF | Ivane |
+| 2 | **Wanym Solution** | Île-de-France | `07 67 16 60 15` | Livraison externalisée pour magasins canapés/literie/cuisines IDF | Ivane |
+| 3 | **Cylora** | Paris / IDF | `07 81 31 11 94` | Prise en charge en magasin, livraison & montage 7j/7 IDF | Ivane |
+| 4 | **Flex Premium** | Paris / 93 / 77 / 91 | `07 63 48 71 16` | Transport mobilier gants blancs & montage pro IDF | Ivane |
+| 5 | **Trading Mobilier Pro** | Paris / IDF | `06 13 51 50 22` | Livraison, montage & installation mobilier pro IDF | Ivane |
+| 6 | **Griffon Movers** | Paris / IDF | `01 80 85 63 53` | Livraison gants blancs & montage mobilier haut de gamme | Ivane |
+| 7 | **TBS Services** | IDF (94) | `01 41 81 05 04` / `07 60 22 09 09` | Logistique & livraison mobilier région parisienne | Ivane |
+| 8 | **Transmob (Paris)** | IDF (77) | `01 85 43 06 40` | Transport & logistique meubles de cuisine et habitat | Ivane |
+| 9 | **LTM Transport** | IDF / National | `01 39 90 11 11` | Logistique, transport, installation & montage de meubles | Waris |
+| 10 | **Install'Meubles** | Lyon (69) | `06 75 94 88 13` | Transport & montage meubles pour magasins (Lyon) | Waris |
+| 11 | **Charlantoine (Lyon)** | Lyon (69) | `04 72 90 01 53` | Livraison & montage/installation de mobilier pour enseignes | Waris |
+| 12 | **Charlantoine (Toulouse)** | Toulouse (31) | `05 61 76 77 66` | Livraison & montage/installation de mobilier pour enseignes | Waris |
+| 13 | **Charlantoine (Strasbourg)** | Strasbourg (67) | `03 88 07 17 07` | Livraison & montage/installation de mobilier pour enseignes | Waris |
+| 14 | **TME** | Montpellier (34) | `04 67 99 64 80` | Livraison dernier kilomètre à 2, montage meubles & cuisines | Waris |
+| 15 | **Abaca Transport** | Nice / PACA (06) | `04 93 24 05 21` | Livraison gants blancs & montage mobilier et canapés | Waris |
+| 16 | **Alopose Services** | Toulouse (31) | `05 61 24 26 58` / `06 81 02 99 93` | Livraison, manutention & montage de mobilier depuis 2003 | Waris |
+| 17 | **Transports Leguillon** | Lille (59) | `03 20 96 03 76` / `06 09 14 12 87` | Transport de meubles pour marques & magasins + montage | Imane |
+| 18 | **Beeliv** | Paris / Lyon / Nantes / Toulouse | `02 52 43 08 00` | Réseau de TPE indépendantes de livraison/montage meubles pour pros | Imane |
+| 19 | **PRESTA' France** | National | `09 71 30 18 15` | Livraison, installation & montage de mobilier | Imane |
+| 20 | **Transmob (Alsace)** | Strasbourg (67) | `03 88 48 64 30` | Transport & logistique meubles de cuisine et habitat | Imane |
+| 21 | **T2T Pro** | Toulouse (31) | `05 62 48 19 46` / `06 88 64 86 63` | Transport, livraison & montage de mobilier | Imane |
+| 22 | **DEL Transport** | Rennes / Ouest (35) | `02 99 13 08 35` | Logistique, livraison & montage de meubles pros/particuliers | Imane |
+| 23 | **13 Trans** | Marseille / Aix (13) | `04 42 26 87 08` | Transport de mobilier & logistique pros/particuliers | Imane |
+| 24 | **Flexatrans** | Marseille / Montpellier (13) | `04 13 10 25 40` | Transport express gros meubles en camion dédié | Imane |
+| 25 | **Innovia Transport (Lyon)** | Lyon (69) | `04 28 29 28 88` | Livraisons sur site & marchandises spécifiques | Yaya |
+| 26 | **Innovia Transport (Toulouse)** | Toulouse (31) | `05 62 72 06 06` | Livraisons sur site & marchandises spécifiques | Yaya |
+| 27 | **Guisnel Distribution** | National (IDF/Lyon/Toulouse) | `02 99 48 47 47` | Livraison étage, montage meubles/literie/cuisines pour enseignes | Yaya |
+| 28 | **Atoutransport** | PACA / Inter-régional | `06 65 48 92 64` / `03 86 96 13 85` | Groupage & transport de meubles | Yaya |
+| 29 | **Dorian Montage** | Île-de-France | `07 68 52 25 80` | Montage mobilier, dressings & cuisines pros/particuliers | Yaya |
+| 30 | **SILKPRO** | Paris / IDF | *WhatsApp via `silkpro.fr`* | Récupération en magasin, transport express & montage à domicile | Ivane |
+
+### + 23 Magasins de meubles / canapés / literie (Paris, Lyon, Marseille, Lille, Nantes, Nice, Strasbourg, Toulouse, Bordeaux)
+Tous les numéros vérifiés et répartis entre les 4 membres sont dans [prospects-tournio-france-b2b.csv](./prospects-tournio-france-b2b.csv) (lignes 17–22 et 37–53).
+
+---
+
+## Liste initiale Île-de-France (suivi des premiers appels)
 
 > **Fichier CSV importable (Excel / Google Sheets / Notion) :** [prospects-tournio-idf.csv](./prospects-tournio-idf.csv)
 > **Source :** Fiches publiques Google Maps vérifiées le 9 décembre 2026 — **17 magasins de meubles indépendants** + **18 TPE de livraison/montage de meubles** (dont **16 numéros mobiles `06`/`07`** directement joignables par appel ou SMS).
