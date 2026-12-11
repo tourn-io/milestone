@@ -97,7 +97,7 @@ Nous créons un nouveau projet open source (`Tournio`) en nous appuyant sur VROO
 
 ## 5. Déclaration d'usage de l'IA
 
-L'IA a été utilisée sur ce jalon avec `whisper.cpp` (`large-v3-turbo`) pour transcrire en local les enregistrements audio des entretiens, et avec un assistant LLM (Claude / Gemini) pour synthétiser les entretiens, vérifier des données sourcées (IPEA, INSEE, tarifs concurrents, licences), mettre en forme les diagrammes Mermaid et relire ce document. Les décisions produit, l'analyse juridique et la validation terrain restent portées par le groupe.
+L'IA a été utilisée sur ce jalon avec `whisper.cpp` (`large-v3-turbo`) pour transcrire en local les enregistrements audio des entretiens, vérifier des données sourcées (IPEA, INSEE, tarifs concurrents, licences), mettre en forme les diagrammes Mermaid.
 
 ## 6. Contribution et regard critique
 
