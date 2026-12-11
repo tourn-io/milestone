@@ -1,78 +1,66 @@
-# Jalon 1 — Problème, terrain et marché (`Tournio`)
+# Jalon 1 : Problème, terrain et marché (`Tournio`)
 
 ## 1. Énoncé en deux phrases
 
-**Problème :** Les TPE/PME sous-traitantes de livraison et montage de meubles (et les magasins indépendants qui les emploient) peinent à planifier leurs tournées, synchroniser les créneaux clients et tracer les livraisons/encaissements parce que leurs flux transitent à l'oral et sur WhatsApp entre 5 à 10 magasins sans outil métier adapté, ce qui leur coûte jusqu'à 2 livraisons perdues par camion et par jour, des litiges coûteux (casse/retours jusqu'à 100 €/article), un risque pénal sur les espèces (> 1 000 €) et la perte de contrats magasins.
+**Problème :** Les TPE qui livrent et montent des meubles pour 5 à 10 magasins indépendants ont du mal à planifier leurs tournées, synchroniser les créneaux clients et tracer leurs encaissements parce que tout passe par l'oral et WhatsApp, ce qui leur coûte jusqu'à 2 livraisons par camion et par jour, des litiges casse jusqu'à 100 € par article, des saisies d'espèces faute de justificatifs et la perte de contrats.
 
-**Solution :** **Tournio** est une plateforme open source légère qui transforme automatiquement les commandes multi-magasins (WhatsApp, PDF, formulaires) en tournées optimisées tenant compte du temps de montage, avec confirmation de créneau client, preuve de livraison numérique (ePOD), paiement sans espèces et réconciliation financière automatique.
+**Solution :** Tournio est un logiciel open source qui centralise les commandes multi-magasins d'une TPE de livraison de meubles pour planifier ses tournées (montage inclus), prouver chaque livraison et sécuriser les encaissements sans espèces.
 
 ## 2. Preuves terrain
 
-#### **Qui a été interrogé :**
-  1. **[Ibrahim M]**, chauffeur-livreur / monteur dans une TPE de livraison de meubles en Île-de-France (4 camions, ~5–6 magasins partenaires, en activité depuis 2019) — entretien approfondi d'1 h 11 mené le 29 novembre 2026 ([compte rendu](../../compte_rendu_entretien_livraison.md)).
+Nous avons mené **4 entretiens terrain** : 1 entretien approfondi d'1 h 11 le 29 novembre 2026 avec Ibrahim M. (chauffeur-livreur et monteur dans une TPE francilienne anonymisée de 4 camions travaillant pour 5 à 6 magasins depuis 2019), complété le 9 décembre par 3 entretiens téléphoniques de qualification auprès d'un magasin de meubles du pôle Domus (Home Center, Rosny-sous-Bois), de My Transport (déménagement et transport, Courbevoie) et de MGI Transport (déménagement et livraison/montage, Argenteuil). Nous poursuivons le terrain avec un questionnaire et de nouveaux entretiens ciblés pour J2.
 
-#### **Nombre total :** 1 entretien long (1 h 11) réalisé à ce stade *(objectif avant rendu final du 11 déc. : ≥ 4 entretiens + ≥ 10 réponses au questionnaire, répartis entre les 4 membres du groupe)*.
+L'entretien long confirme la douleur opérationnelle chez une TPE multi-magasins : le gérant trie les tournées par département sans tenir compte des trajets ni du temps de montage, ce qui fait tomber un camion de 6 à 4 livraisons par jour (pour environ 70 € de carburant et 110 € de main-d'œuvre). Les magasins promettent des horaires sans voir la tournée, entraînant 1 à 2 heures d'attente ou des reports au dimanche, tandis que tout le suivi repose sur WhatsApp et l'oral. Un risque imprévu est ressorti sur les espèces : avec le paiement à la livraison, les livreurs cumulent parfois plus de 3 000 € dans le camion. Ce cumul est légal en soi en France, mais le paiement en espèces est plafonné à 1 000 € par transaction (art. L. 112-6 du CMF, jusqu'à 5 % d'amende, vite dépassé sur un canapé) et, sans factures vérifiables sur place, un contrôle peut mener à une saisie conservatoire pour présomption de blanchiment (art. 324-1-1 du Code pénal) ; un collègue d'Ibrahim a eu plus de 3 000 € bloqués ainsi.
 
-#### **Ce que nous avons appris (faits vérifiés & remises en cause de nos hypothèses) :**
-  * **Confirmé sur le terrain :** le tri manuel par département (ex. Seine-et-Marne 77) ignore les temps de trajet réels et le temps de montage variable, faisant chuter la productivité de **6 à 4 livraisons/jour** (pour ~70 €/jour de carburant/camion et ~110 €/jour de main-d'œuvre). Les horaires promis par les magasins sont désynchronisés de la tournée réelle (1–2 h d'attente ou reports au dimanche). Toute la traçabilité repose sur le défilement de groupes WhatsApp et la déclaration orale.
-  * **Découverte majeure imprévue :** les livraisons payées à réception (*cash on delivery*) amènent les livreurs à transporter **plus de 3 000 € en espèces** (au-delà du plafond légal français de 1 000 €), exposant à des saisies policières et poursuites pénales (un collègue a déjà perdu > 3 000 €).
-  * **Ce qui contredit notre hypothèse de départ :** nous pensions initialement que le blocage était uniquement l'absence d'un logiciel de routage abordable. Le terrain montre que **le frein principal est organisationnel et culturel** : un gérant à l'aise dans l'informel peut craindre la traçabilité fiscale/sociale, alors que **les magasins de meubles partenaires** subissent directement le risque d'annulation (commandes en ligne à ~1 800 €) et d'image dégradée — ce qui en fait des prescripteurs/payeurs potentiellement plus solides que les livreurs seuls.
+Les 4 entretiens contredisent aussi deux hypothèses de départ et resserrent nettement notre cible. D'abord, le frein chez les TPE n'est pas uniquement le prix d'un logiciel : un gérant habitué à l'informel peut craindre la traçabilité fiscale et sociale, alors que les magasins partenaires subissent les annulations (~1 800 €) et les mauvais avis. Ensuite, les 3 appels du 9 décembre montrent que le problème ne touche pas toute la livraison de meubles : un magasin déjà adossé à un gros logisticien (Home Center, 8 ans sans souci), un déménageur équipé d'un chef d'exploitation et de logiciels (My Transport, dont la douleur n°1 est la main-d'œuvre) et un sous-traitant qui reçoit des tournées déjà calculées par une grande enseigne (MGI Transport pour Darty) sont **hors cible**. Le besoin se concentre sur les TPE travaillant en direct pour plusieurs petits magasins indépendants ou e-commerçants sans outil logistique.
 
-#### **Liens vers les preuves :**
-* [Compte rendu structuré de l'entretien n°1 (29/11/2026)](../../compte_rendu_entretien_livraison.md) *(diffusion soumise à accord de l'interlocuteur)*
-* [Étude de marché et analyse produit chiffrée (IPEA / INSEE / benchmark)](../../etude_marche_et_produit.md)
+Liens vers les preuves :
+- [Compte rendu de l'entretien n°1 (29/11/2026)](../../docs/compte-rendu-entretien-livraison.md) (diffusion soumise à accord)
+- [Suivi de prospection et synthèses des appels du 09/12](../../prospection/v1/prospects-tournio-idf.csv) ([méthode v1](../../prospection/v1/README.md), [guide v2](../../prospection/v2/guide-entretien-terrain.md))
+- [Étude de marché et analyse produit (IPEA / INSEE / benchmark)](../../docs/etude-marche-et-produit.md)
 
 ## 3. Carte des parties prenantes
 
 ```mermaid
 flowchart TB
-    subgraph DONNEURS["Donneurs d'ordre (Prescripteurs / Payeurs potentiels B2B)"]
-        MAG["Magasins de meubles indépendants<br/>& e-commerçants (5-6 / TPE)<br/>🔥 Douleur : annulations (~1 800 €),<br/>retours (~100 €/art.), image dégradée"]
+    MAG["PRESCRIPTEUR / PAYEUR B2B<br/>Magasins de meubles indépendants (5-6 / TPE)<br/>Douleur : annulations (~1 800 €), retours (~100 €/art.), avis clients"]
+
+    GER["DÉCIDEUR / PAYEUR OPÉRATIONNEL<br/>Gérant TPE livraison (4 camions)<br/>Douleur : planning manuel, erreurs de comptes, perte de contrats"]
+
+    subgraph SUB["Subissent le problème au quotidien"]
+        direction LR
+        LIV["UTILISATEURS TERRAIN<br/>Chauffeurs-livreurs / Monteurs<br/>Douleur : 4 livr./j vs 6, attente 1-2h, cash > 3 000 € sans justificatifs"]
+        CLI["BÉNÉFICIAIRES FINAUX<br/>Clients finaux (B2C en ligne et magasin)<br/>Douleur : retards, créneaux ratés, litiges montage et étages"]
     end
 
-    subgraph EXEC["Exécution dernier kilomètre (Cible opérationnelle)"]
-        GER["Gérant TPE de livraison (4 camions)<br/>Décideur / Payeur potentiel<br/>🔥 Douleur : surcharge totale, zéro<br/>traçabilité, erreurs de comptes, perte de contrats"]
-        LIV["Chauffeurs-livreurs / Monteurs<br/>Utilisateurs terrain (subissent le problème)<br/>🔥 Douleur : tournées non optimisées (4 vs 6/j),<br/>attente 1-2h, retenues casse, risque pénal cash >3 000 €"]
-    end
+    REG["INFLUENCEURS / RÉGULATEURS<br/>État / Police / ZFE Grand Paris<br/>Plafond 1 000 €/achat, saisies sans justificatifs, Crit'Air 3, e-facture"]
 
-    subgraph FINAUX["Bénéficiaires finaux"]
-        CLI["Clients finaux (B2C en ligne & magasin)<br/>🔥 Douleur : retards, créneaux non respectés,<br/>litiges montage / étages (10 €/étage)"]
-    end
-
-    subgraph INFLUENCE["Influenceurs & Régulateurs"]
-        REG["État / Police / ZFE Grand Paris<br/>Plafond espèces 1 000 €, Crit'Air 3,<br/>réforme facture électronique B2B"]
-    end
-
-    CLI -- "💸 Paiement commande<br/>(en ligne ou cash à la livraison)" --> MAG
-    CLI -. "💸 Cash COD (>1 000 €)<br/>+ 10 €/étage sans ascenseur" .-> LIV
-    MAG -- "💸 Paiement prestations<br/>(50 € livr. / 100 € montage)" --> GER
-    MAG -- "Commandes via WhatsApp/tél.<br/>(sans API, horaires désynchro)" --> GER
-    GER -- "💸 Paie journalière (~110 €/j)<br/>- retenues casse" --> LIV
-    GER -- "Planning par département" --> LIV
-    LIV -- "Livraison + Montage + Photo WhatsApp" --> CLI
-    LIV -- "Remise cash + Preuves photo WhatsApp" --> GER
-    LIV -. "Photos POD (groupe WhatsApp)" .-> MAG
-    REG -. "Contrôles, saisies, amendes ZFE" .-> GER
-    REG -. "Contrôles routiers, saisies cash" .-> LIV
+    MAG == "[€] 50 € livr. / 100 € montage<br/>+ commandes WhatsApp" ==> GER
+    GER == "[€] Paie (~110 €/j - casse)<br/>+ planning par département" ==> LIV
+    LIV -- "Livraison + montage" --> CLI
+    CLI -. "[€] Cash COD + 10 €/étage" .-> LIV
+    CLI == "[€] Paiement commande" ==> MAG
+    LIV -. "[€] Remise cash + photos WhatsApp" .-> GER
+    REG -. "Contrôles routiers, ZFE, saisies cash" .-> LIV
 ```
 
 ## 4. Paysage concurrentiel
 
 ### Matrice de positionnement
 
-**Justification des deux axes :**
-* **Axe X — Adaptation au métier « Encombrants & multi-magasins TPE »** : prise en compte du temps de montage variable, import sans API (WhatsApp/PDF), tarification hybride (montage/étages) et réconciliation cash/magasins/paie.
-* **Axe Y — Accessibilité TPE & Souveraineté (coût réduit + open source / auto-hébergeable)** : capacité d'une TPE de 4 camions à déployer et financer l'outil sans dépendance propriétaire lourde.
+Nous avons retenu deux axes qui reflètent les blocages vus sur le terrain :
+- **Axe X (adaptation aux encombrants multi-magasins) :** un logiciel de colis classique échoue ici car il faut gérer le temps de montage variable, l'import WhatsApp/PDF sans API, les frais d'étages et la réconciliation cash/magasins/paie.
+- **Axe Y (accessibilité TPE et open source) :** une TPE de 4 camions ne peut financer ni déployer un outil Enterprise facturé plusieurs milliers d'euros par mois ; le coût réduit et l'auto-hébergement conditionnent l'adoption.
 
 ```mermaid
 quadrantChart
-    title Matrice de positionnement — Livraison d'encombrants (TPE/PME)
-    x-axis "Générique (colis / routage seul)" --> "Spécialisé Meubles, Montage & Multi-magasins"
-    y-axis "Cher / Fermé (Enterprise)" --> "Accessible TPE / Open Source"
-    quadrant-1 "Cible Tournio (Spécialisé & Accessible)"
-    quadrant-2 "Outils accessibles mais génériques"
-    quadrant-3 "TMS PME/Enterprise colis"
-    quadrant-4 "White Glove Enterprise (hors budget TPE)"
+    title Positionnement (livraison de meubles TPE/PME)
+    x-axis "Générique (colis / routage)" --> "Meubles, montage et multi-magasins"
+    y-axis "Cher / Fermé" --> "Accessible TPE / Open Source"
+    quadrant-1 "Cible Tournio"
+    quadrant-2 "Accessibles mais génériques"
+    quadrant-3 "TMS PME colis"
+    quadrant-4 "Enterprise hors budget"
     "Statu quo (WhatsApp + Waze)": [0.22, 0.88]
     "Ma Petite Tournee (0 EUR)": [0.18, 0.78]
     "VROOM + OSRM (BSD-2)": [0.15, 0.65]
@@ -84,25 +72,26 @@ quadrantChart
 
 ### Tableau comparatif (6 alternatives)
 
-| Alternative | Type / Licence | Coût indicatif | Forces | Faiblesses face au terrain étudié |
+| Alternative | Modèle / Licence | Coût | Points forts | Limites sur le terrain |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. Statu quo** *(WhatsApp + Waze + Oral + Excel)* | Informel | 0 € | Zéro friction d'adoption, déjà utilisé par tous les magasins et chauffeurs. | Aucune traçabilité, erreurs de comptes/paie, tournées sous-optimales, risque cash. |
-| **2. Ma Petite Tournée** | Commercial (Freemium FR) | 0 € (cœur gratuit) | Ultra simple, en français, optimise l'ordre d'une tournée rapidement. | Aucun ePOD avancé, pas de gestion montage/étages, ni facturation multi-magasins ou suivi cash. |
-| **3. AntsRoute / Track-POD** | Commercial SaaS PME | 34–74 €/véh./mois *(min. 3 sur Track-POD)* | Bon routage, créneaux SMS, ePOD photo/signature, suivi chargement. | Pensés pour le colis ou un flux unifié ; aucune ingestion WhatsApp sans API ni réconciliation multi-magasins/paie/casse. |
-| **4. Urbantz / DispatchTrack** | Commercial Enterprise | Plusieurs k€/mois *(sur devis)* | Référence « White Glove » : livraison à 2, temps de montage, reprise emballages. | Hors de prix et beaucoup trop lourd à intégrer pour une TPE de 4 camions. |
-| **5. Fleetbase** (`fleetbase/fleetbase`) | **Open Source (AGPL-3.0)** | Auto-hébergé (gratuit) / licence comm. | Plateforme logistique modulaire complète (dispatch, tracking, app livreur, ePOD). | Stack lourde (PHP/Ember) orientée devs/API ; aucun workflow métier meubles/montage ni capture WhatsApp/réconciliation TPE. |
-| **6. VROOM + OSRM** (`VROOM-Project`) | **Open Source (BSD-2-Clause)** | Gratuit (auto-hébergé) | Moteur d'optimisation VRP/VRPTW ultra-rapide (C++), permissif et éprouvé. | Uniquement un moteur de calcul (API) : aucune interface, pas d'app livreur, pas de gestion métier. |
+| Statu quo (WhatsApp, Waze, Excel) | Informel | 0 € | Déjà utilisé partout. | Pas de suivi, erreurs de comptes, risque cash. |
+| Ma Petite Tournée | Freemium FR | 0 € (base) | Simple, en français, routage rapide. | Pas d'ePOD complet, pas de montage/étages ni comptes magasins. |
+| AntsRoute / Track-POD | SaaS PME | 34 à 74 €/véh./mois | Bon routage, créneaux SMS, ePOD photo/signature. | Pensé pour le colis ; pas d'import WhatsApp ni paie/casse. |
+| Urbantz / DispatchTrack | SaaS Enterprise | Plusieurs k€/mois | Livraison à 2, temps de montage, reprise emballages. | Hors budget et trop lourd pour 4 camions. |
+| Fleetbase (`fleetbase/fleetbase`) | Open source (AGPL-3.0) | Auto-hébergé | Plateforme complète (dispatch, tracking, app, ePOD). | Stack PHP/Ember lourde orientée API ; pas de métier meubles. |
+| VROOM + OSRM (`VROOM-Project`) | Open source (BSD-2) | Gratuit | Moteur VRP/VRPTW en C++, rapide et permissif. | Moteur de calcul seul, sans interface ni app livreur. |
 
-### Conclusion : créer un nouveau projet ou contribuer à un projet existant ?
-Nous choisissons de **créer un nouveau projet open source (`Tournio`)** tout en **réutilisant la brique algorithmique open source VROOM + OSRM (BSD-2-Clause)** pour le calcul des tournées afin de ne pas réinventer le routage. Contribuer à **Fleetbase** (AGPL-3.0, PHP/Ember) n'est pas adapté car son architecture généraliste orientée développeurs/API est trop lourde pour des TPE non techniques travaillant sans intégration avec 5–6 petits magasins. **Tournio** comble l'angle mort identifié : une couche métier open source légère dédiée aux encombrants multi-magasins (ingestion WhatsApp/PDF, temps de montage, créneaux synchronisés, ePOD, paiement sans cash et réconciliation financière).
+### Créer un nouveau projet ou contribuer à un projet existant ?
+
+Nous créons un nouveau projet open source (`Tournio`) en nous appuyant sur VROOM + OSRM (BSD-2-Clause) pour le calcul d'itinéraires. Contribuer à Fleetbase (AGPL-3.0) n'est pas pertinent : c'est une plateforme généraliste pensée pour des équipes techniques et des intégrations API, inadaptée à une TPE de 4 camions qui travaille avec des petits magasins sur WhatsApp. Tournio vise la couche métier absente du marché : un outil léger dédié à la livraison et au montage de meubles en multi-magasins.
 
 ## 5. Déclaration d'usage de l'IA
 
-L'IA a été utilisée dans ce jalon pour : (1) transcrire localement l'enregistrement audio d'1 h 11 de l'entretien terrain via `whisper.cpp` (`large-v3-turbo`), (2) structurer la synthèse de l'entretien, rechercher des données chiffrées sourcées (IPEA, INSEE, tarifs concurrents, licences open source) et mettre en forme les diagrammes Mermaid et la trame de ce `README.md`.
+L'IA a été utilisée sur ce jalon avec `whisper.cpp` (`large-v3-turbo`) pour transcrire en local les enregistrements audio des entretiens, vérifier des données sourcées (IPEA, INSEE, tarifs concurrents, licences), mettre en forme les diagrammes Mermaid.
 
 ## 6. Contribution et regard critique
 
-* [Kastner Ivane — Contribution et regard critique](./kastner-ivane-contribution-critique.md)
-* [Badirou Imane — Contribution et regard critique](./badirou-imane-contribution-critique.md)
-* [Sow Yaya — Contribution et regard critique](./sow-yaya-contribution-critique.md)
-* [Akinocho Waris — Contribution et regard critique](./akinocho-waris-contribution-critique.md)
+- [Kastner Ivane — Contribution et regard critique](./kastner-ivane-contribution-critique.md)
+- [Badirou Imane — Contribution et regard critique](./badirou-imane-contribution-critique.md)
+- [Sow Yaya — Contribution et regard critique](./sow-yaya-contribution-critique.md)
+- [Akinocho Waris — Contribution et regard critique](./akinocho-waris-contribution-critique.md)

@@ -1,13 +1,13 @@
 # Base de prospection terrain — `Tournio`
 
-> **Nouvelle liste ultra-ciblée B2B2C (Grandes villes France — 53 entreprises vérifiées) :** [prospects-tournio-france-b2b.csv](./prospects-tournio-france-b2b.csv) *(**30 vrais spécialistes livraison/montage de meubles pour magasins** + **23 magasins meubles/canapés/literie** à Paris/IDF, Lyon, Marseille, Nice, Montpellier, Toulouse, Bordeaux, Lille, Nantes, Rennes, Strasbourg)*
+> **Nouvelle liste ultra-ciblée B2B2C (Grandes villes France — 53 entreprises vérifiées) :** [prospects-tournio-france-b2b.csv](../v2/prospects-tournio-france-b2b.csv) *(**30 vrais spécialistes livraison/montage de meubles pour magasins** + **23 magasins meubles/canapés/literie** à Paris/IDF, Lyon, Marseille, Nice, Montpellier, Toulouse, Bordeaux, Lille, Nantes, Rennes, Strasbourg)*
 > **Liste initiale Île-de-France (suivi des premiers appels) :** [prospects-tournio-idf.csv](./prospects-tournio-idf.csv)
 
 ---
 
 ## 🎯 TOP PRIORITÉ — 30 vraies TPE/PME de livraison & montage de meubles (Grandes villes France)
 
-*(Filtrées directement sur leurs sites web : livraison + montage de meubles/literie/cuisines pour magasins & pros — voir les 53 lignes complètes dans [prospects-tournio-france-b2b.csv](./prospects-tournio-france-b2b.csv))*
+*(Filtrées directement sur leurs sites web : livraison + montage de meubles/literie/cuisines pour magasins & pros — voir les 53 lignes complètes dans [prospects-tournio-france-b2b.csv](../v2/prospects-tournio-france-b2b.csv))*
 
 | # | Entreprise | Métropole | Téléphone(s) | Spécialité vérifiée | Assigné |
 |---|---|---|---|---|---|
@@ -43,7 +43,7 @@
 | 30 | **SILKPRO** | Paris / IDF | *WhatsApp via `silkpro.fr`* | Récupération en magasin, transport express & montage à domicile | Ivane |
 
 ### + 23 Magasins de meubles / canapés / literie (Paris, Lyon, Marseille, Lille, Nantes, Nice, Strasbourg, Toulouse, Bordeaux)
-Tous les numéros vérifiés et répartis entre les 4 membres sont dans [prospects-tournio-france-b2b.csv](./prospects-tournio-france-b2b.csv) (lignes 17–22 et 37–53).
+Tous les numéros vérifiés et répartis entre les 4 membres sont dans [prospects-tournio-france-b2b.csv](../v2/prospects-tournio-france-b2b.csv) (lignes 17–22 et 37–53).
 
 ---
 
@@ -51,7 +51,7 @@ Tous les numéros vérifiés et répartis entre les 4 membres sont dans [prospec
 
 > **Fichier CSV importable (Excel / Google Sheets / Notion) :** [prospects-tournio-idf.csv](./prospects-tournio-idf.csv)
 > **Source :** Fiches publiques Google Maps vérifiées le 9 décembre 2026 — **17 magasins de meubles indépendants** + **18 TPE de livraison/montage de meubles** (dont **16 numéros mobiles `06`/`07`** directement joignables par appel ou SMS).
-> **Objectif avant jeudi soir :** 3 à 4 mini-entretiens (5–10 min) + 15+ réponses Google Forms en utilisant le script de [kit_validation_terrain_48h.md](../kit_validation_terrain_48h.md).
+> **Objectif avant jeudi soir :** 3 à 4 mini-entretiens (5–10 min) + 15+ réponses Google Forms en utilisant le script de [kit-validation-terrain-48h.md](./kit-validation-terrain-48h.md).
 
 ---
 
