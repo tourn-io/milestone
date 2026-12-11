@@ -1,7 +1,5 @@
 # Contribution et regard critique — Jalon 1 (Yaya Sow)
 
-*(10 lignes maximum)*
-
-* **Ce que j'ai produit :** *(préciser les artefacts / entretiens / commits réalisés).*
-* **Limite, doute ou décision du groupe que je remets en question :** *(un vrai point de regard critique personnel).*
-* **Ce que j'en retiens :** *(ce que cela implique pour la suite du projet).*
+* **Ce que j'ai produit :** J'ai appelé les entreprises de transport, déménagement et livraison de mobilier qui m'ont été attribuées. Les échanges qualifiés sont suivis dans la [prospection v1](../../prospection/v1/prospects-tournio-idf.csv), notamment avec MGI Transport ([transcription](../../prospection/meeting/srt/mgi-transport.srt)) et My Transport ([transcription](../../prospection/meeting/srt/my-transport.srt)) ; certains contacts ont répondu clairement, tandis que d'autres n'ont pas répondu.
+* **Limite, doute ou décision du groupe que je remets en question :** Les cibles rencontrées sont trop petites ou trop dépendantes d'autres acteurs : certaines sont des filiales ou des sous-traitants, tandis que d'autres travaillent déjà avec un partenaire logistique qu'elles ne souhaitent pas remplacer.
+* **Ce que j'en retiens :** Pour J2, je continuerai les appels, mais en privilégiant les décideurs directement : dirigeants, gérants ou responsable logistique des sociétés ou magasins concernés, plutôt que les sous-traitants dont les tournées sont déjà imposées par une grande enseigne ou un partenaire existant.
