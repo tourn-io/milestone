@@ -23,35 +23,25 @@ Liens vers les preuves :
 
 ```mermaid
 flowchart TB
-    subgraph PAY["Prescripteurs / Payeurs potentiels"]
-        MAG["Magasins de meubles indépendants (5-6 / TPE)<br/>Douleur : annulations (~1 800 €), retours (~100 €/art.), avis clients"]
-    end
+    MAG["PRESCRIPTEUR / PAYEUR B2B<br/>Magasins de meubles indépendants (5-6 / TPE)<br/>Douleur : annulations (~1 800 €), retours (~100 €/art.), avis clients"]
 
-    subgraph DEC["Décideur / Payeur opérationnel"]
-        GER["Gérant TPE livraison (4 camions)<br/>Douleur : planning manuel, erreurs de comptes, perte de contrats"]
-    end
+    GER["DÉCIDEUR / PAYEUR OPÉRATIONNEL<br/>Gérant TPE livraison (4 camions)<br/>Douleur : planning manuel, erreurs de comptes, perte de contrats"]
 
     subgraph SUB["Subissent le problème au quotidien"]
-        LIV["Chauffeurs-livreurs / Monteurs<br/>Douleur : 4 livr./j vs 6, attente 1-2h, cash > 3 000 € sans justificatifs"]
-        CLI["Clients finaux (B2C en ligne et magasin)<br/>Douleur : retards, créneaux ratés, litiges montage et étages"]
+        direction LR
+        LIV["UTILISATEURS TERRAIN<br/>Chauffeurs-livreurs / Monteurs<br/>Douleur : 4 livr./j vs 6, attente 1-2h, cash > 3 000 € sans justificatifs"]
+        CLI["BÉNÉFICIAIRES FINAUX<br/>Clients finaux (B2C en ligne et magasin)<br/>Douleur : retards, créneaux ratés, litiges montage et étages"]
     end
 
-    subgraph INF["Influenceurs / Régulateurs"]
-        REG["État / Police / ZFE Grand Paris<br/>Plafond 1 000 €/achat, saisies sans justificatifs, Crit'Air 3, e-facture"]
-    end
+    REG["INFLUENCEURS / RÉGULATEURS<br/>État / Police / ZFE Grand Paris<br/>Plafond 1 000 €/achat, saisies sans justificatifs, Crit'Air 3, e-facture"]
 
-    CLI == "[€] Paiement commande" ==> MAG
-    CLI -. "[€] Cash à la livraison + 10 €/étage" .-> LIV
-    MAG == "[€] Prestations (50 € livr. / 100 € montage)" ==> GER
-    GER == "[€] Paie (~110 €/j) moins retenues casse" ==> LIV
-    LIV == "[€] Remise cash + photos WhatsApp" ==> GER
-
-    MAG -- "Commandes WhatsApp/tél. (horaires désynchro)" --> GER
-    GER -- "Planning par département" --> LIV
+    MAG == "[€] 50 € livr. / 100 € montage<br/>+ commandes WhatsApp" ==> GER
+    GER == "[€] Paie (~110 €/j - casse)<br/>+ planning par département" ==> LIV
     LIV -- "Livraison + montage" --> CLI
-    LIV -. "Photos POD (WhatsApp)" .-> MAG
-    REG -. "Contrôles, amendes ZFE, saisies" .-> GER
-    REG -. "Contrôles routiers, saisies cash" .-> LIV
+    CLI -. "[€] Cash COD + 10 €/étage" .-> LIV
+    CLI == "[€] Paiement commande" ==> MAG
+    LIV -. "[€] Remise cash + photos WhatsApp" .-> GER
+    REG -. "Contrôles routiers, ZFE, saisies cash" .-> LIV
 ```
 
 ## 4. Paysage concurrentiel
