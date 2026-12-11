@@ -1,0 +1,127 @@
+1
+00:00:00,000 --> 00:00:01,000
+Bonjour.
+
+2
+00:00:01,000 --> 00:00:02,000
+Oui, bonjour.
+
+3
+00:00:02,000 --> 00:00:05,000
+Vous êtes bien My Transport, Déménagement et Transport ?
+
+4
+00:00:05,000 --> 00:00:06,000
+C'est bien ça monsieur.
+
+5
+00:00:07,000 --> 00:00:12,000
+Je me présente, je suis Yaya, je suis en dernière année d'études.
+
+6
+00:00:12,000 --> 00:00:15,000
+Je fais une enquête pour mon projet de fin d'études.
+
+7
+00:00:15,000 --> 00:00:16,000
+D'accord.
+
+8
+00:00:16,000 --> 00:00:19,000
+J'ai juste quelques questions à vous poser.
+
+9
+00:00:19,000 --> 00:00:23,000
+Je suis juste un petit peu occupé, dites-moi c'est quoi comme questions ?
+
+10
+00:00:23,000 --> 00:00:27,000
+C'est lié à tout ce qui est livraison et montage.
+
+11
+00:00:30,000 --> 00:00:37,000
+Donc vous, vous livrez surtout pour des particuliers ou pour plusieurs magasins de meubles ?
+
+12
+00:00:37,000 --> 00:00:42,000
+Pour tout le monde. Tout ce qui rapporte de l'argent, on le fait.
+
+13
+00:00:52,000 --> 00:00:58,000
+Racontez-moi comment vous préparez des tournées, et ça vous prend combien de temps par exemple ?
+
+14
+00:00:59,000 --> 00:01:05,000
+Bah écoutez, moi un client il m'appelle, il me dit qu'il a besoin de ça, et après nous à ce moment-là on organise une équipe.
+
+15
+00:01:06,000 --> 00:01:10,000
+Par rapport à ça, tout ça c'est assez simple.
+
+16
+00:01:10,000 --> 00:01:14,000
+S'il y a quelque chose d'assez urgent, bah le prix sera plus cher.
+
+17
+00:01:16,000 --> 00:01:19,000
+Alors vous avez personne dans votre entourage qui a besoin d'un déménagement ?
+
+18
+00:01:19,000 --> 00:01:21,000
+Non, actuellement on n'en a pas.
+
+19
+00:01:22,000 --> 00:01:31,000
+Dites-moi qu'est-ce qui vous fait perdre le plus de clients ou d'argent lié à tout ce qui est...
+
+20
+00:01:31,000 --> 00:01:33,000
+Très honnêtement, c'est les humains.
+
+21
+00:01:34,000 --> 00:01:41,000
+La main-d'œuvre, on a de la très bonne main-d'œuvre, et on en a qui sont très relou, du coup c'est un peu compliqué.
+
+22
+00:01:43,000 --> 00:01:48,000
+Donc si je comprends bien, c'est vous-même qui gérez toute votre logistique, vous ne travaillez pas avec une entreprise externe ?
+
+23
+00:01:49,000 --> 00:01:53,000
+Bah oui, on a un chef d'exploitation qui est fait pour ça.
+
+24
+00:01:57,000 --> 00:02:02,000
+Et pour le déménagement, vous avez des magasins d'ameublement qui vous contactent pour faire des livraisons ?
+
+25
+00:02:03,000 --> 00:02:06,000
+Ça reste occasionnel.
+
+26
+00:02:08,000 --> 00:02:15,000
+Et là vous utilisez un logiciel ou tout est fait sur papier ?
+
+27
+00:02:16,000 --> 00:02:20,000
+Nous on a quand même tout via l'ordinateur aujourd'hui.
+
+28
+00:02:21,000 --> 00:02:29,000
+Les logiciels que vous utilisez dans le quotidien, vous pouvez m'en citer ?
+
+29
+00:02:29,000 --> 00:02:41,000
+Ah y'en a pas mal hein, c'est payant déjà, on utilise pas mal de logiciels, je pourrais pas tous les citer.
+
+30
+00:02:44,000 --> 00:02:49,000
+Merci pour la réponse quand même.
+
+31
+00:02:51,000 --> 00:02:57,000
+Bah écoutez, nickel, prenez soin de vous, bon courage pour la suite, merci.
+
+32
+00:02:58,000 --> 00:03:00,950
+Merci, au revoir.
