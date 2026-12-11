@@ -1,7 +1,7 @@
 # Contribution et regard critique — Jalon 1 (Ivane Kastner)
 
-*(10 lignes maximum)*
+- **Ce que j'ai produit :**  J'ai  transcrit et nettoyé les enregistrements des entretiens (`prospection/meeting/srt/`) et lancé la campagne d'appels v2 avec un premier entretien qualifié chez Wanym Solution ([suivi prospection v2](../../prospection/v2/prospects-tournio-france-b2b.csv)).
 
-* **Ce que j'ai produit :** *(ex. entretien terrain du 29/11, transcription et synthèse, lien vers le commit / artefact).*
-* **Limite, doute ou décision du groupe que je remets en question :** *(ex. un point fragile sur notre cible payeuse, l'adoption terrain, ou la taille du marché).*
-* **Ce que j'en retiens :** *(ce que cela change concrètement pour le jalon suivant).*
+- **Limite ou doute que je remets en question :** Notre base terrain reste encore trop fine sur le cœur de cible.
+
+- **Ce que j'en retiens :** Pour J2, il faut continuer les appels ciblés côté magasins indépendants et exploiter le rappel prévu avec Wanym Solution (qui a codé son propre outil `nam-y.com`) pour trier les vraies exigences terrain avant de figer le périmètre du POC.
